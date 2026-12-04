@@ -1,0 +1,14 @@
+[
+    {
+        "reference": "Customers receive refunds within 7 days.",
+        "answer": "Customers receive refunds within 7 days."
+    },
+    {
+        "reference": "Products are delivered within 3 days.",
+        "answer": "Products are delivered within 10 days."
+    },
+    {
+        "reference": "The monthly subscription costs 499 rupees.",
+        "answer": "The monthly subscription costs 499 rupees and includes free technical support."
+    }
+]
