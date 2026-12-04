@@ -12,7 +12,7 @@ python main.py --reference "The service supports offline access." --answer "The 
 
 The output shows each original claim, its verdict, the most relevant evidence sentence when available, and an explanation.
 
-To run your own cases, add objects with `reference` and `answer` string fields to `examples.json` (the supplied file is an empty list):
+To run your own cases, add objects with `reference` and `answer` string fields to `examples.json` 
 
 ```json
 [
